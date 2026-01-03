@@ -1,0 +1,132 @@
+strict graph {
+
+
+	"Norrath" [  weight=0 ];
+
+	"Norrath" -- "Straylight" [  weight=54 ];
+
+	"Norrath" -- "Faerun" [  weight=129 ];
+
+	"Norrath" -- "Tristram" [  weight=142 ];
+
+	"Norrath" -- "AlphaCentauri" [  weight=15 ];
+
+	"Norrath" -- "Arbre" [  weight=135 ];
+
+	"Norrath" -- "Snowdin" [  weight=75 ];
+
+	"Norrath" -- "Tambi" [  weight=82 ];
+
+	"Tristram" [  weight=0 ];
+
+	"Tristram" -- "Tambi" [  weight=49 ];
+
+	"Tristram" -- "Straylight" [  weight=97 ];
+
+	"Tristram" -- "Faerun" [  weight=58 ];
+
+	"Tristram" -- "Norrath" [  weight=142 ];
+
+	"Tristram" -- "AlphaCentauri" [  weight=118 ];
+
+	"Tristram" -- "Arbre" [  weight=122 ];
+
+	"Tristram" -- "Snowdin" [  weight=103 ];
+
+	"AlphaCentauri" [  weight=0 ];
+
+	"AlphaCentauri" -- "Straylight" [  weight=91 ];
+
+	"AlphaCentauri" -- "Faerun" [  weight=13 ];
+
+	"AlphaCentauri" -- "Norrath" [  weight=15 ];
+
+	"AlphaCentauri" -- "Tristram" [  weight=118 ];
+
+	"AlphaCentauri" -- "Arbre" [  weight=116 ];
+
+	"AlphaCentauri" -- "Snowdin" [  weight=12 ];
+
+	"AlphaCentauri" -- "Tambi" [  weight=18 ];
+
+	"Arbre" [  weight=0 ];
+
+	"Arbre" -- "Straylight" [  weight=40 ];
+
+	"Arbre" -- "Faerun" [  weight=24 ];
+
+	"Arbre" -- "Norrath" [  weight=135 ];
+
+	"Arbre" -- "Tristram" [  weight=122 ];
+
+	"Arbre" -- "AlphaCentauri" [  weight=116 ];
+
+	"Arbre" -- "Snowdin" [  weight=129 ];
+
+	"Arbre" -- "Tambi" [  weight=53 ];
+
+	"Snowdin" [  weight=0 ];
+
+	"Snowdin" -- "Tambi" [  weight=15 ];
+
+	"Snowdin" -- "Straylight" [  weight=99 ];
+
+	"Snowdin" -- "Faerun" [  weight=60 ];
+
+	"Snowdin" -- "Norrath" [  weight=75 ];
+
+	"Snowdin" -- "Tristram" [  weight=103 ];
+
+	"Snowdin" -- "AlphaCentauri" [  weight=12 ];
+
+	"Snowdin" -- "Arbre" [  weight=129 ];
+
+	"Tambi" [  weight=0 ];
+
+	"Tambi" -- "Arbre" [  weight=53 ];
+
+	"Tambi" -- "Snowdin" [  weight=15 ];
+
+	"Tambi" -- "Straylight" [  weight=70 ];
+
+	"Tambi" -- "Faerun" [  weight=71 ];
+
+	"Tambi" -- "Norrath" [  weight=82 ];
+
+	"Tambi" -- "Tristram" [  weight=49 ];
+
+	"Tambi" -- "AlphaCentauri" [  weight=18 ];
+
+	"Straylight" [  weight=0 ];
+
+	"Straylight" -- "Arbre" [  weight=40 ];
+
+	"Straylight" -- "Snowdin" [  weight=99 ];
+
+	"Straylight" -- "Tambi" [  weight=70 ];
+
+	"Straylight" -- "Faerun" [  weight=67 ];
+
+	"Straylight" -- "Norrath" [  weight=54 ];
+
+	"Straylight" -- "Tristram" [  weight=97 ];
+
+	"Straylight" -- "AlphaCentauri" [  weight=91 ];
+
+	"Faerun" [  weight=0 ];
+
+	"Faerun" -- "Arbre" [  weight=24 ];
+
+	"Faerun" -- "Snowdin" [  weight=60 ];
+
+	"Faerun" -- "Tambi" [  weight=71 ];
+
+	"Faerun" -- "Straylight" [  weight=67 ];
+
+	"Faerun" -- "Norrath" [  weight=129 ];
+
+	"Faerun" -- "Tristram" [  weight=58 ];
+
+	"Faerun" -- "AlphaCentauri" [  weight=13 ];
+
+}

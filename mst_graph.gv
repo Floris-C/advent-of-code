@@ -1,0 +1,48 @@
+strict graph {
+
+
+	"Tristram" [  weight=0 ];
+
+	"Tristram" -- "Tambi" [  weight=49 ];
+
+	"AlphaCentauri" [  weight=0 ];
+
+	"AlphaCentauri" -- "Snowdin" [  weight=12 ];
+
+	"AlphaCentauri" -- "Faerun" [  weight=13 ];
+
+	"AlphaCentauri" -- "Norrath" [  weight=15 ];
+
+	"Arbre" [  weight=0 ];
+
+	"Arbre" -- "Faerun" [  weight=24 ];
+
+	"Arbre" -- "Straylight" [  weight=40 ];
+
+	"Snowdin" [  weight=0 ];
+
+	"Snowdin" -- "Tambi" [  weight=15 ];
+
+	"Snowdin" -- "AlphaCentauri" [  weight=12 ];
+
+	"Tambi" [  weight=0 ];
+
+	"Tambi" -- "Snowdin" [  weight=15 ];
+
+	"Tambi" -- "Tristram" [  weight=49 ];
+
+	"Straylight" [  weight=0 ];
+
+	"Straylight" -- "Arbre" [  weight=40 ];
+
+	"Faerun" [  weight=0 ];
+
+	"Faerun" -- "AlphaCentauri" [  weight=13 ];
+
+	"Faerun" -- "Arbre" [  weight=24 ];
+
+	"Norrath" [  weight=0 ];
+
+	"Norrath" -- "AlphaCentauri" [  weight=15 ];
+
+}

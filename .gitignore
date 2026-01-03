@@ -1,6 +1,7 @@
 #hiding aoc inputs
 inputs/
 aoc-24/example.txt
+aoc-25/**/*.txt
 
 #hiding golang module requirements/sums
 *.mod
