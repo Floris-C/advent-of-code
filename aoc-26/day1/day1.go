@@ -50,27 +50,14 @@ func part1(p string) int {
 		return m[keys[i]] > m[keys[j]]
 	})
 
-	for key, val := range m {
-		fmt.Printf("%v: %v\n", key, val)
-	}
-
 	solve := 1
 	for _, val := range keys[:3] {
-		// string to int
 		i, err := strconv.Atoi(val)
 		if err != nil {
-			// ... handle error
 			panic(err)
 		}
-
 		solve *= int(i)
 	}
-	fmt.Println(keys)
-	fmt.Println(keys[:3])
-
-	// sort.Slice()
-
-	// slices.SortFunc[]()
 
 	return solve
 }
